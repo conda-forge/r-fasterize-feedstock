@@ -3,7 +3,7 @@
 
 package:
   name: r-fasterize
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 77a06ec3005f28709cebd5830b04e7cdde7760f8008202192c11e62be20ff61a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
